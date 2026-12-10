@@ -1,0 +1,4 @@
+[submodule "FinalProject/open-pencil"]
+	path = FinalProject/open-pencil
+	url = https://github.com/danilmezor/open-pencil.git
+	branch = feat/ruler-guide-visibility
