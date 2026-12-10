@@ -20,4 +20,4 @@ Team submission for the OpenPencil project by Kai Janowicz and Danil Zanozin.
 
 `open-pencil/` points to the `feat/ruler-guide-visibility` branch of the team's OpenPencil fork. The branch contains the ruler guide visibility feature and the Gitea workflow. The Ansible playbook builds this branch. `ruler-guide-visibility.patch` is the mail-formatted feature patch.
 
-The feature addresses the visibility portion of [OpenPencil issue #2282](https://github.com/open-pencil/open-pencil/issues/2282). The tagged course release and grading pull request remain to be created.
+The feature addresses the visibility portion of [OpenPencil issue #2282](https://github.com/open-pencil/open-pencil/issues/2282). The assignment also requires a software release containing the feature and a pull request for grading the `FinalProject` folder.
