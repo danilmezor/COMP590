@@ -11,11 +11,11 @@
       curl -fsSL https://bun.com/install | bash
      args: 
       executable: /bin/bash
-      creates: "~/.bun/bin/bun"
+      creates: "{{ ansible_env.HOME }}/.bun/bin/bun"
 
    - name: link bun 
      ansible.builtin.file:
-      src: "~/.bun/bin/bun"
+      src: "{{ ansible_env.HOME }}/.bun/bin/bun"
       dest: /usr/local/bin/bun
       state: link
       force: true
